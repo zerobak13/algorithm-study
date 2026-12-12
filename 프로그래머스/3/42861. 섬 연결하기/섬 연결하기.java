@@ -4,6 +4,7 @@ class Solution {
     public int solution(int n, int[][] costs) {
         int answer = 0;
         parents = new int [n];
+        //처음엔 자기자신이 대장
         for(int i=0;i<n;i++){
             parents[i]=i;
         }
@@ -18,11 +19,9 @@ class Solution {
                 answer+=c[2];
             }
         }
-        
-       
         return answer;
     }
-    
+    //대장 찾고 재귀나오면서 다 세팅함 
     int find(int v){
         if(parents[v]!=v){
             parents[v]=find(parents[v]);
