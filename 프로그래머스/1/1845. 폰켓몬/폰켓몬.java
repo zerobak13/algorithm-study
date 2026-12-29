@@ -7,7 +7,7 @@ class Solution {
             s.add(num);
         }
         int n=nums.length;
-        if(n/2<s.size()){//length로해도되나
+        if(n/2<s.size()){//length없음
             answer=n/2;
         }
         else{

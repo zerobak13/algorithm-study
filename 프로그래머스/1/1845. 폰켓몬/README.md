@@ -2,6 +2,10 @@
 
 [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/1845) 
 
+### 성능 요약
+
+메모리: 82.7 MB, 시간: 2.28 ms, 언어: Java
+
 ### 구분
 
 코딩테스트 연습 > 해시
@@ -12,6 +16,6 @@
 
 ### 제출 일자
 
-2026년 12월 29일 23:38:35
+2026년 12월 29일 23:38:53
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
